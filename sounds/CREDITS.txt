@@ -1,0 +1,95 @@
+Sound effects of Thousand Cuts V5: Ninja Kitchen
+================================================
+Except the six Light files at the end, every file is CC0 1.0 (public domain dedication, https://creativecommons.org/publicdomain/zero/1.0/):
+free for commercial games, no credit required. Listed here anyway, with thanks.
+
+All came through the "Game Sound Effects" library (https://anvolworks.com/games), which names its sources
+as Kenney (kenney.nl), OpenGameArt and Freesound authors. Unless marked otherwise the files are unchanged; the game trims and
+fades them while playing, and some are filtered or pitched then too. A file marked "excerpt" was cut from the
+original at MP3 frame boundaries, without re-encoding. "Original" is the name in that library, and the link is
+https://anvolworks.com/games/sounds/<original>.mp3 (four exceptions are written out).
+
+File                  Original                                    Used for
+break.mp3             impact-sounds/impactGlass_light_000         target, board and shield breaking
+break2.mp3            impact-sounds/impactGlass_light_001         same, take 2
+break3.mp3            impact-sounds/impactGlass_light_002         same, take 3
+coin.mp3              casino-audio/chips-collide-1                coins and Shards; Cocktail peak: the shaker
+coin2.mp3             casino-audio/chips-collide-2                same, take 2
+coin3.mp3             casino-audio/chips-collide-3                same, take 3
+electric.mp3          opengameart/electric-1                      Thunder: cuts, peak, buzz loop; Atomic peak
+explosion.mp3         digital-audio/spaceTrash1                   boss defeated, Rage and cinematic finish
+hit.mp3               impact-sounds/impactWood_light_000          a cut landing
+hit2.mp3              impact-sounds/impactWood_light_001          same, take 2
+hit3.mp3              impact-sounds/impactWood_light_002          same, take 3
+ice.mp3               opengameart/ice-1                           Ice, freeze
+pop.mp3               opengameart/pop-1                           orb or special target appears; Cocktail peak
+portal.mp3            opengameart/portal-1                        Void cinematic
+powerup.mp3           music-jingles/jingles_PIZZI10               upgrade bought
+sword_swing.mp3       rpg-audio/knifeSlice                        blade swing
+sword_swing2.mp3      rpg-audio/knifeSlice2                       same, take 2
+unlock.mp3            opengameart/unlock-1                        achievement, gift code
+win.mp3               music-jingles/jingles_PIZZI02               boss reward, Daily Challenge result
+aqua.mp3              opengameart/splash-2                        Aqua
+wind.mp3              opengameart/whoosh-4                        Wind; the rush of air when Rage starts
+earth.mp3             impact-sounds/impactMining_000              Earth: the thump under a cut
+magma.mp3             sci-fi-sounds/explosionCrunch_000           Magma peak: the blast
+venom.mp3             opengameart/bubbles-2                       Venom
+light.mp3             opengameart/chime-4                         Light
+dark.mp3              sci-fi-sounds/forceField_001                Dark: the force under the breath
+cocktail.mp3          impact-sounds/impactGlass_medium_000        Cocktail
+shield.mp3            impact-sounds/impactMetal_light_000         golden shield hit
+shield2.mp3           impact-sounds/impactMetal_light_002         same, take 2
+plate.mp3             impact-sounds/impactMetal_heavy_001         armour plate breaking; Curse: low metal
+tap.mp3               interface-sounds/click_001                  menu buttons
+chest_open.mp3        rpg-audio/creak1                            chest opening
+reveal_common.mp3     interface-sounds/confirmation_001           chest: Common
+reveal_rare.mp3       interface-sounds/confirmation_002           chest: Rare
+reveal_legendary.mp3  music-jingles/jingles_STEEL02               chest: Legendary
+reveal_ultimate.mp3   "Trumpet Fanfare" (see below)               chest: Ultimate
+boss_gong.mp3         opengameart/clang-3                         boss arrives; Curse: low metal
+boss_drum.mp3         opengameart/drum-3                          boss arrives, Ultimate reveal, Rage storm
+rage_boom.mp3         sci-fi-sounds/lowFrequency_explosion_000    Rage starts and ends, boss defeated, Earth and Atomic peaks
+warning.mp3           opengameart/clock_tick-1                    boss timer running low
+burn.mp3              opengameart/hiss-1                          magma-trail ticks; Magma: the hiss on a cut
+poison.mp3            opengameart/bubbles-3                       poison ticks; Venom, take 2; juice of a cut
+heartbeat.mp3         opengameart/heartbeat-1                     Curse Rage
+fire.mp3              opengameart/campfire-1 (excerpt)            Flame: the fire loop
+crackle.mp3           opengameart/campfire-2                      Flame: crackle on a cut and in the peak; burn ticks
+fire_roar.mp3         sci-fi-sounds/thrusterFire_000 (excerpt)    Flame: whoosh of a cut, roar of the peak
+match.mp3             freesound/matchstick-1 (excerpt)            Flame: ignition on a cut
+match2.mp3            freesound/matchstick-3 (excerpt)            same, take 2
+lava.mp3              "heavy bubbles" (see below)                 Magma: cuts, peak and boiling loop
+splash.mp3            opengameart/splash-1                        Aqua, take 2
+splash2.mp3           opengameart/splash-4                        Aqua, take 3; juice of a cut
+wave.mp3              opengameart/ocean_wave-2                    Aqua peak
+sea.mp3               opengameart/ocean_wave-1 (excerpt)          Aqua loop
+gust.mp3              opengameart/whoosh-1 (excerpt)              Wind, takes 2 and 3; the whirl in the Wind and Flame peaks
+howl.mp3              opengameart/wind-3                          Wind peak
+wind_loop.mp3         opengameart/wind-1 (excerpt)                Wind and Ice loops
+thunder.mp3           opengameart/thunder-1 (excerpt)             Thunder peak
+slam.mp3              opengameart/ground_slam-1                   Earth; the golden shield breaking; Rage starts and ends
+slam2.mp3             opengameart/ground_slam-3                   Earth: the crack
+earth2.mp3            impact-sounds/impactMining_002              Earth: the thump, take 2
+bubbles.mp3           opengameart/bubbles-1 (excerpt)             Venom: take 3, peak and loop
+breath.mp3            opengameart/breath-2                        Dark
+whispers.mp3          "whispers" (see below)                      Dark, take 2 and peak; Curse loop
+drone.mp3             "drone" (see below) (excerpt)               Dark peak and loop
+chain.mp3             opengameart/chain-1                         Curse: takes 2 and 3, peak
+chain2.mp3            opengameart/chain-3                         Curse
+glass.mp3             impact-sounds/impactGlass_heavy_000         Cocktail; the golden shield breaking
+glass2.mp3            impact-sounds/impactGlass_heavy_002         same, take 2
+glitch.mp3            interface-sounds/glitch_001                 Null
+glitch2.mp3           interface-sounds/glitch_003                 same, take 2
+
+reveal_ultimate.mp3: https://anvolworks.com/games/full/350428-cb23d801b88615e9.mp3
+"heavy bubbles" (lava.mp3): https://anvolworks.com/games/full/577880-23e61894e27c743d.mp3
+"whispers" (whispers.mp3): https://anvolworks.com/games/full/341836-d7cbed0ff96b4d34.mp3
+"drone" (drone.mp3): https://anvolworks.com/games/full/553952-3e532299cecc4607.mp3
+
+Universe, Atomic, Void and the shield's bell, fizz and electric snap, and all the music, are computed by the game
+(src/audio/synth.ts, src/audio/score.ts); no recording is involved.
+
+Light element: light.mp3, light2.mp3, light3.mp3, light4.mp3, light_echo.mp3, light_bloom.mp3
+  Cut, tuned and filtered from two recordings by "tanweraman", supplied by the game's owner:
+  "Wind Chimes Bells" (325260) and "Small Chimes Loop" (325258). Downloaded from Pixabay
+  (confirmed by the owner, 30 Dec 2026); used under the Pixabay Content License, not CC0.
