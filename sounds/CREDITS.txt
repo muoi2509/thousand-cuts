@@ -80,6 +80,12 @@ glass.mp3             impact-sounds/impactGlass_heavy_000         Cocktail; the 
 glass2.mp3            impact-sounds/impactGlass_heavy_002         same, take 2
 glitch.mp3            interface-sounds/glitch_001                 Null
 glitch2.mp3           interface-sounds/glitch_003                 same, take 2
+crunch.mp3            opengameart/chop_food-1                     A cut into crisp produce
+crunch2.mp3           opengameart/chop_food-3                     same, take 2
+squish.mp3            opengameart/squish-1                        A cut into soft produce
+squish2.mp3           opengameart/squish-3                        same, take 2
+ding.mp3              opengameart/ding-2                          The ripe spot of a boss is cut
+bell.mp3              opengameart/bell-1                          An order goes out
 
 reveal_ultimate.mp3: https://anvolworks.com/games/full/350428-cb23d801b88615e9.mp3
 "heavy bubbles" (lava.mp3): https://anvolworks.com/games/full/577880-23e61894e27c743d.mp3
